@@ -12,6 +12,7 @@ wheels/
 # Folders
 data/
 .ipynb_checkpoints/
+no_push/
 
 # Files
 results/*.joblib
